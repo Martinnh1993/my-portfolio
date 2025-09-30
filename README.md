@@ -1,53 +1,36 @@
-# Next.js & HeroUI Template
+# My Portfolio Website  
 
-This is a template for creating applications using Next.js 14 (app directory) and HeroUI (v2).
+This is my personal portfolio website built with **Next.js** and **HeroUI**. It showcases my CV, background, portfolio of projects, and other details about me.  
 
-[Try it on CodeSandbox](https://githubbox.com/heroui-inc/heroui/next-app-template)
+👉 [Live Demo (if hosted, e.g., Vercel link here)](https://yourdomain.com)  
 
-## Technologies Used
+---
 
-- [Next.js 14](https://nextjs.org/docs/getting-started)
-- [HeroUI v2](https://heroui.com/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Tailwind Variants](https://tailwind-variants.org)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Framer Motion](https://www.framer.com/motion/)
-- [next-themes](https://github.com/pacocoursey/next-themes)
+## ✨ Features  
 
-## How to Use
+- **About Me** – a quick introduction to who I am.  
+- **CV / Resume** – highlights of my professional experience and skills.  
+- **Portfolio** – selected projects I’ve worked on with descriptions and links.  
+- **Contact** – easy ways to get in touch with me.  
+- **Responsive Design** – optimized for desktop and mobile.  
+- **Dark/Light Theme** – supports theme switching using `next-themes`.  
 
-### Use the template with create-next-app
+---
 
-To create a new project based on this template using `create-next-app`, run the following command:
+## 🛠️ Technologies Used  
 
-```bash
-npx create-next-app -e https://github.com/heroui-inc/next-app-template
-```
+- [Next.js 14](https://nextjs.org/) – React framework with the App Router.  
+- [HeroUI v2](https://heroui.com/) – modern UI component library.  
+- [Tailwind CSS](https://tailwindcss.com/) – utility-first CSS framework.  
+- [TypeScript](https://www.typescriptlang.org/) – for type safety.  
+- [Framer Motion](https://www.framer.com/motion/) – smooth animations.  
 
-### Install dependencies
+---
 
-You can use one of them `npm`, `yarn`, `pnpm`, `bun`, Example using `npm`:
+## 🚀 Getting Started  
 
-```bash
-npm install
-```
-
-### Run the development server
+### 1. Clone the repository  
 
 ```bash
-npm run dev
-```
-
-### Setup pnpm (optional)
-
-If you are using `pnpm`, you need to add the following code to your `.npmrc` file:
-
-```bash
-public-hoist-pattern[]=*@heroui/*
-```
-
-After modifying the `.npmrc` file, you need to run `pnpm install` again to ensure that the dependencies are installed correctly.
-
-## License
-
-Licensed under the [MIT license](https://github.com/heroui-inc/next-app-template/blob/main/LICENSE).
+git clone https://github.com/Martinnh1993/my-portfolio.git
+cd my-portfolio
